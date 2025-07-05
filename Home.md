@@ -1,1 +1,1 @@
-Welcome to the devTinder wiki!
+The devTinder is a project which is built upon `node.js` for backend and `react` for frontend.
